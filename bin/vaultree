@@ -1,0 +1,6 @@
+#!/bin/bash
+# vaultree — Encrypted secrets vault (shell launcher)
+# Ensures the Node.js script is called from the correct directory
+
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+exec node "$DIR/vaultree.js" "$@"

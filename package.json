@@ -1,0 +1,24 @@
+{
+  "name": "vaultree",
+  "version": "1.0.0",
+  "description": "Local encrypted secrets vault with CLI — manage passwords, API keys, and config tokens securely",
+  "main": "bin/vaultree.js",
+  "bin": {
+    "vaultree": "./bin/vaultree.js"
+  },
+  "scripts": {
+    "prepublishOnly": "chmod +x bin/vaultree bin/vaultree.js"
+  },
+  "keywords": ["vault","secrets","encrypted","cli","password-manager","env"],
+  "author": "Chen Su",
+  "license": "MIT",
+  "dependencies": {
+    "yargs": "^17.7.2",
+    "chalk": "^4.1.2",
+    "inquirer": "^8.2.5",
+    "clipboardy": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
